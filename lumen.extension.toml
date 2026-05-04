@@ -1,0 +1,17 @@
+[extension]
+id = "extension.notion"
+version = "0.1.0"
+lumen_compatibility = "^0.1"
+config_schema = "extension.notion.config"
+integrity = "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+
+[loading]
+kind = "mcp_style"
+protocol = "lumen-extension-mcp-v1"
+
+[[descriptors]]
+adapter_id = "notion.knowledge_base"
+family = "knowledge_base"
+display_name = "Notion knowledge base"
+contract_version = "^0.1"
+config_schema = "notion.knowledge_base.config"

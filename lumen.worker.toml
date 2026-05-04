@@ -1,0 +1,30 @@
+[package]
+id = "community.notion"
+version = "0.1.0"
+summary = "Search, fetch, and update Notion pages and databases via the Notion MCP server."
+
+[[skills]]
+id = "notion-knowledge"
+path = "skills/notion-knowledge"
+mcp_servers = ["notion"]
+
+[[mcp_servers]]
+id = "notion"
+descriptor = "mcp/notion.toml"
+tool_exposure = { kind = "discover-all" }
+exposed_tools = [
+  "search",
+  "fetch",
+  "create-pages",
+  "update-page",
+  "move-pages",
+  "duplicate-page",
+  "create-database",
+  "update-database",
+  "create-comment",
+  "get-comments",
+  "get-users",
+  "get-self",
+  "get-user",
+]
+auth = { kind = "extension-defined", scheme = "env-bearer-header" }

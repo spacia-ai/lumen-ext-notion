@@ -1,0 +1,8 @@
+[mcp.notion]
+type = "remote"
+transport = "sse"
+url = "https://mcp.notion.com/mcp"
+enabled = true
+
+[mcp.notion.headers]
+Authorization = "Bearer {secret:notion/NOTION_OAUTH_TOKEN}"
